@@ -36,21 +36,30 @@ All of these run in the browser. Click a picture to play.
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://glimmerwing-grove.vercel.app"><img alt="Glimmerwing Grove title screen" src="https://raw.githubusercontent.com/sylvia-barick/Glimmerwing-Grove-game/HEAD/docs/screenshots/title.jpg"></a><br>
       <b>Glimmerwing Grove</b><br>
       Pixel-art fairy platformer with 36 levels, 6 realms and 6 bosses.<br>
       <i>Phaser 4, TypeScript</i><br>
       <a href="https://glimmerwing-grove.vercel.app">Play</a> · <a href="https://github.com/sylvia-barick/Glimmerwing-Grove-game">Code</a>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
+      <a href="https://pawnic.djyo.tech/"><img alt="PAWnic start screen" src="https://raw.githubusercontent.com/sylvia-barick/sylvia-barick/main/assets/pawnic.jpg"></a><br>
+      <b>PAWnic</b> (team)<br>
+      Real-time multiplayer "hot potato" with a cat: pass it in time, and the last player left wins the on-chain prize pool.<br>
+      <i>Next.js, Supabase, Stellar</i><br>
+      <a href="https://pawnic.djyo.tech/">Play</a> · <a href="https://github.com/sylvia-barick/pawnic">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://tanrun.vercel.app"><img alt="TanRun jungle zone" src="https://raw.githubusercontent.com/sylvia-barick/TanRun/HEAD/docs/screenshots/Jungle.png"></a><br>
       <b>TanRun</b><br>
       3D endless runner through four zones, with power-ups and missions.<br>
       <i>Unity 6, C#, WebGL</i><br>
       <a href="https://tanrun.vercel.app">Play</a> · <a href="https://github.com/sylvia-barick/TanRun">Code</a>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://penguingame-blond.vercel.app"><img alt="Penguin Grenade Blitz gameplay" src="https://raw.githubusercontent.com/sylvia-barick/Penguin_game/HEAD/docs/screenshot.jpg"></a><br>
       <b>Penguin Grenade Blitz</b><br>
       3D arcade defence game: stop endless waves of orcas with snow-grenades.<br>
@@ -59,8 +68,6 @@ All of these run in the browser. Click a picture to play.
     </td>
   </tr>
 </table>
-
-**Also:** [PAWnic](https://pawnic.djyo.tech/) (team), a real-time multiplayer "hot potato" game with on-chain prize pools. Built with Next.js, Supabase and Stellar. [Code](https://github.com/sylvia-barick/pawnic)
 
 ## Open source contributions
 
