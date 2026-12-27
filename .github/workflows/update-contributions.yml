@@ -1,0 +1,29 @@
+name: Update contributions
+
+on:
+  schedule:
+    - cron: "17 */6 * * *" # every 6 hours
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: update-contributions
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - name: Add new pull requests and bug reports
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/update_contributions.py
+      - name: Commit if the README changed
+        run: |
+          git diff --quiet README.md && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Add new open source contributions" README.md
+          git push

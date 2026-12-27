@@ -85,14 +85,24 @@ All of these run in the browser. Click a picture to play.
 | **Bitcoin Dev Kit** (bdk-sp) | Stops eligible inputs being skipped, which left silent payments the receiver could never find | [#85](https://github.com/bitcoindevkit/bdk-sp/pull/85) | ![Status](https://img.shields.io/github/pulls/detail/state/bitcoindevkit/bdk-sp/85?label=) |
 | **TanStack Pacer** | Fixes an async queue that stopped for good when taking items from the back | [#326](https://github.com/TanStack/pacer/pull/326) | ![Status](https://img.shields.io/github/pulls/detail/state/TanStack/pacer/326?label=) |
 | **Graphify** | Stops git merges from silently deleting graph data | [#6325](https://github.com/Graphify-Labs/graphify/pull/6325) | ![Status](https://img.shields.io/github/pulls/detail/state/Graphify-Labs/graphify/6325?label=) |
+| **Selfgraph** | Fully erases a source's values, including those left behind by deletes, edits and unmerges | [#2143](https://github.com/hydra-db/selfgraph/pull/2143) | ![Status](https://img.shields.io/github/pulls/detail/state/hydra-db/selfgraph/2143?label=) |
 
-### Other bugs reported
+<!-- pull-requests:end -->
 
-| Project | Bug | Issue |
-|---|---|---|
-| **Floresta** (Bitcoin client) | Balance changes are not saved for transactions already in the address history | [#1581](https://github.com/getfloresta/Floresta/issues/1581) |
-| **Bitcoin Dev Kit** (bdk-sp) | Recipients without an output are counted, so the receiver can't detect the payment | [#84](https://github.com/bitcoindevkit/bdk-sp/issues/84) |
-| **Selfgraph** | Values from an erased source can still be read | [#2128](https://github.com/hydra-db/selfgraph/issues/2128) |
+### Bugs reported
+
+| Project | Bug | Issue | Status |
+|---|---|---|---|
+| **Floresta** (Bitcoin client) | Balance changes are not saved for transactions already in the address history | [#1581](https://github.com/getfloresta/Floresta/issues/1581) | ![Status](https://img.shields.io/github/issues/detail/state/getfloresta/Floresta/1581?label=) |
+| **Bitcoin Dev Kit** (bdk-sp) | Recipients without an output are counted, so the receiver can't detect the payment | [#84](https://github.com/bitcoindevkit/bdk-sp/issues/84) | ![Status](https://img.shields.io/github/issues/detail/state/bitcoindevkit/bdk-sp/84?label=) |
+| **Selfgraph** | Values from an erased source can still be read | [#2128](https://github.com/hydra-db/selfgraph/issues/2128) | ![Status](https://img.shields.io/github/issues/detail/state/hydra-db/selfgraph/2128?label=) |
+| **ethereum.org** | The Devcon Mumbai video page still says Devcon 8 is upcoming | [#19825](https://github.com/ethereum/ethereum-org-website/issues/19825) | ![Status](https://img.shields.io/github/issues/detail/state/ethereum/ethereum-org-website/19825?label=) |
+| **ethereum.org** | The "Copied" label disappears early when a code block is copied again | [#20220](https://github.com/ethereum/ethereum-org-website/issues/20220) | ![Status](https://img.shields.io/github/issues/detail/state/ethereum/ethereum-org-website/20220?label=) |
+| **TanStack Pacer** | The async queue stops for good when taking items from the back | [#324](https://github.com/TanStack/pacer/issues/324) | ![Status](https://img.shields.io/github/issues/detail/state/TanStack/pacer/324?label=) |
+| **ethereum.org** | Layer 2 data is frozen because the API it came from was shut down | [#20268](https://github.com/ethereum/ethereum-org-website/issues/20268) | ![Status](https://img.shields.io/github/issues/detail/state/ethereum/ethereum-org-website/20268?label=) |
+| **Graphify** | Merging two git branches silently deletes graph data | [#6322](https://github.com/Graphify-Labs/graphify/issues/6322) | ![Status](https://img.shields.io/github/issues/detail/state/Graphify-Labs/graphify/6322?label=) |
+
+<!-- bug-reports:end -->
 
 ## Achievements
 
