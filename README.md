@@ -86,6 +86,8 @@ All of these run in the browser. Click a picture to play.
 | **TanStack Pacer** | Fixes an async queue that stopped for good when taking items from the back | [#326](https://github.com/TanStack/pacer/pull/326) | ![Status](https://img.shields.io/github/pulls/detail/state/TanStack/pacer/326?label=) |
 | **Graphify** | Stops git merges from silently deleting graph data | [#6325](https://github.com/Graphify-Labs/graphify/pull/6325) | ![Status](https://img.shields.io/github/pulls/detail/state/Graphify-Labs/graphify/6325?label=) |
 | **Selfgraph** | Fully erases a source's values, including those left behind by deletes, edits and unmerges | [#2143](https://github.com/hydra-db/selfgraph/pull/2143) | ![Status](https://img.shields.io/github/pulls/detail/state/hydra-db/selfgraph/2143?label=) |
+| **Selfgraph** | Erase values a source later changed (2/3) | [#2158](https://github.com/hydra-db/selfgraph/pull/2158) | ![Status](https://img.shields.io/github/pulls/detail/state/hydra-db/selfgraph/2158?label=) |
+| **Selfgraph** | Erase values that merges and unmerges left (3/3) | [#2159](https://github.com/hydra-db/selfgraph/pull/2159) | ![Status](https://img.shields.io/github/pulls/detail/state/hydra-db/selfgraph/2159?label=) |
 
 <!-- pull-requests:end -->
 
