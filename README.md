@@ -1,36 +1,13 @@
-<h1 align="center">Hi, I'm Sylvia Barick 👋</h1>
+<h1 align="center">Hi, I'm Sylvia Barick</h1>
 
-<p align="center">
-  <b>AI/ML undergraduate · Full-stack developer · Web3 builder · Game developer</b><br>
-  Kolkata, India
-</p>
-
-<p align="center">
-  <a href="https://sylvia-seven.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0E75B6?style=for-the-badge&logo=vercel&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/sylvia-barick-081651321/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
-  <a href="https://x.com/5_barick"><img alt="X" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"></a>
-</p>
-
-<p align="center">
-  <a href="#about-me">About</a> ·
-  <a href="#projects">Projects</a> ·
-  <a href="#games">Games</a> ·
-  <a href="#open-source-contributions">Open source</a> ·
-  <a href="#achievements">Achievements</a> ·
-  <a href="#skills">Skills</a>
-</p>
+<p align="center">I build AI tools, blockchain apps and browser games, and put them online for people to use.</p>
 
 ## About me
 
-I'm a B.Tech student in Computer Science (AI & ML) at IEM Kolkata. I build AI tools, blockchain apps and browser games, put them online, and contribute fixes to open source projects.
-
-| | |
-|---|---|
-| 🎓 **Education** | B.Tech CSE (AI & ML), Institute of Engineering & Management, Kolkata · 2024 – present · **CGPA 8.8** |
-| 🏆 **Top result** | Winner, Tech Triad Hackathon, IIT Kharagpur |
-| 🌍 **Open source** | Pull request merged into [ethereum.org](https://github.com/ethereum/ethereum-org-website/pull/20221) |
-| 🎮 **Games** | 4 solo-built browser games, made with Unity, Three.js and Phaser |
-| 📫 **Email** | taniabarick15@gmail.com |
+- **Studying** B.Tech in Computer Science (AI & ML) at the Institute of Engineering & Management, Kolkata, 2024 to present, with a **CGPA of 8.8**
+- **Building** AI agents for payments and team knowledge, and privacy-focused apps on Stellar and Midnight
+- **Making games** in Unity, Three.js and Phaser that anyone can play in the browser
+- **Contributing** to open source, with a pull request merged into [ethereum.org](https://github.com/ethereum/ethereum-org-website/pull/20221) and fixes submitted to Bitcoin Dev Kit, TanStack and Graphify
 
 ## Projects
 
@@ -41,8 +18,8 @@ I'm a B.Tech student in Computer Science (AI & ML) at IEM Kolkata. I build AI to
 | **Reflow** | Works out why a Razorpay payment failed and picks a recovery action. A separate verifier blocks any action that breaks a safety rule. | Python, FastAPI, scikit-learn, SQLite | [Code](https://github.com/sylvia-barick/reflow) |
 | **Provenance** | Pulls team decisions out of Discord chats and stores them in a searchable knowledge graph. | Next.js, TypeScript, Gemini, HydraDB | [Live](https://prova-9zmp.vercel.app/) · [Code](https://github.com/sylvia-barick/prova) |
 | **Sentinel** | Learns the rules of a payment flow from one correct example, then finds the exact step where a broken one fails. | Python, Claude API | [Code](https://github.com/sylvia-barick/Sentinel) |
-| **AEGIS** 👥 | AI agents that detect and verify disasters, then release relief funds on a blockchain testnet. | TypeScript, AI agents, Ethereum Sepolia | [Live](https://aegis-amber.vercel.app) · [Code](https://github.com/sylvia-barick/aegis) |
-| **Mindpal** 👥 | Platform for early autism detection and support, combining EEG analysis, VR and IoT. | TypeScript, React, VR | [Live](https://mindpal222.vercel.app) · [Code](https://github.com/sylvia-barick/mindpal222) |
+| **AEGIS** (team) | AI agents that detect and verify disasters, then release relief funds on a blockchain testnet. | TypeScript, AI agents, Ethereum Sepolia | [Live](https://aegis-amber.vercel.app) · [Code](https://github.com/sylvia-barick/aegis) |
+| **Mindpal** (team) | Platform for early autism detection and support, combining EEG analysis, VR and IoT. | TypeScript, React, VR | [Live](https://mindpal222.vercel.app) · [Code](https://github.com/sylvia-barick/mindpal222) |
 
 ### Web3
 
@@ -50,10 +27,8 @@ I'm a B.Tech student in Computer Science (AI & ML) at IEM Kolkata. I build AI to
 |---|---|---|---|
 | **Confidential Splits** | Splits group expenses while keeping each person's balance private with zero-knowledge proofs. | TypeScript, React, Midnight, Compact | [Live](https://midlev4.vercel.app) · [Code](https://github.com/sylvia-barick/confidential_splits) |
 | **SplitStellar** | Splits cross-border expenses and reduces the number of payments needed to settle up. | Next.js, Rust, Soroban, Stellar | [Live](https://splitstellar-one.vercel.app) · [Code](https://github.com/sylvia-barick/splitstellar) |
-| **Umbra** 👥 | Options trading protocol made of five smart contracts, deployed on Stellar testnet. | Rust, Soroban, TypeScript | [Code](https://github.com/sylvia-barick/umbra) |
-| **AutoPay Agent** 👥 | Manages and pays subscriptions through a Telegram bot, with budget limits and gasless payments. | React, Node.js, MongoDB, MetaMask | [Live](https://autopay-frontend-rouge.vercel.app/) · [Code](https://github.com/sylvia-barick/autopay_agent) |
-
-👥 = built with a teammate
+| **Umbra** (team) | Options trading protocol made of five smart contracts, deployed on Stellar testnet. | Rust, Soroban, TypeScript | [Code](https://github.com/sylvia-barick/umbra) |
+| **AutoPay Agent** (team) | Manages and pays subscriptions through a Telegram bot, with budget limits and gasless payments. | React, Node.js, MongoDB, MetaMask | [Live](https://autopay-frontend-rouge.vercel.app/) · [Code](https://github.com/sylvia-barick/autopay_agent) |
 
 ## Games
 
@@ -61,40 +36,31 @@ All of these run in the browser. Click a picture to play.
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://glimmerwing-grove.vercel.app"><img alt="Glimmerwing Grove title screen" src="https://raw.githubusercontent.com/sylvia-barick/Glimmerwing-Grove-game/HEAD/docs/screenshots/title.jpg"></a><br>
       <b>Glimmerwing Grove</b><br>
       Pixel-art fairy platformer with 36 levels, 6 realms and 6 bosses.<br>
       <i>Phaser 4, TypeScript</i><br>
       <a href="https://glimmerwing-grove.vercel.app">Play</a> · <a href="https://github.com/sylvia-barick/Glimmerwing-Grove-game">Code</a>
     </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://tanrun.vercel.app"><img alt="TanRun jungle zone" src="https://raw.githubusercontent.com/sylvia-barick/TanRun/HEAD/docs/screenshots/Jungle.png"></a><br>
       <b>TanRun</b><br>
-      3D endless runner through four zones, with power-ups, missions and a guardian chasing you.<br>
+      3D endless runner through four zones, with power-ups and missions.<br>
       <i>Unity 6, C#, WebGL</i><br>
       <a href="https://tanrun.vercel.app">Play</a> · <a href="https://github.com/sylvia-barick/TanRun">Code</a>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://sylvia-barick.github.io/astra/"><img alt="ASTRA boss level in Lanka" src="https://raw.githubusercontent.com/sylvia-barick/astra/HEAD/docs/screenshots/05-journey-lanka-boss.jpg"></a><br>
-      <b>ASTRA: War of Lanka</b><br>
-      3D action game inspired by the Ramayana, with hidden-move duels settled on Solana devnet.<br>
-      <i>Three.js, Rust, Anchor, MagicBlock</i><br>
-      <a href="https://sylvia-barick.github.io/astra/">Play</a> · <a href="https://github.com/sylvia-barick/astra">Code</a>
-    </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://penguingame-blond.vercel.app"><img alt="Penguin Grenade Blitz gameplay" src="https://raw.githubusercontent.com/sylvia-barick/Penguin_game/HEAD/docs/screenshot.jpg"></a><br>
       <b>Penguin Grenade Blitz</b><br>
-      3D arcade defence game: throw cluster snow-grenades to stop endless waves of orcas.<br>
+      3D arcade defence game: stop endless waves of orcas with snow-grenades.<br>
       <i>Three.js, TypeScript</i><br>
       <a href="https://penguingame-blond.vercel.app">Play</a> · <a href="https://github.com/sylvia-barick/Penguin_game">Code</a>
     </td>
   </tr>
 </table>
 
-**Also: [PAWnic](https://pawnic.djyo.tech/)** 👥, a real-time multiplayer "hot potato" game with on-chain prize pools. Built with Next.js, Supabase and Stellar. [Code](https://github.com/sylvia-barick/pawnic)
+**Also:** [PAWnic](https://pawnic.djyo.tech/) (team), a real-time multiplayer "hot potato" game with on-chain prize pools. Built with Next.js, Supabase and Stellar. [Code](https://github.com/sylvia-barick/pawnic)
 
 ## Open source contributions
 
@@ -119,41 +85,47 @@ All of these run in the browser. Click a picture to play.
 
 ## Achievements
 
-| Result | Event |
-|---|---|
-| 🥇 **Winner** | Tech Triad Hackathon, IIT Kharagpur |
-| 💡 **Most Innovative** | Hack Synthesis 2.0 |
-| 🎯 **Finalist** | Kshitij, IIT Kharagpur |
-| 🚀 **Hackathons** | Hexafalls 2025, Craftncode 2024 |
-| ⛓️ **Web3 programs** | Algorand Buildstation, Team1 Avalanche, Rise In (Celo and Stellar) |
+- **Winner**, Tech Triad Hackathon, IIT Kharagpur
+- **Most Innovative**, Hack Synthesis 2.0
+- **Finalist**, Kshitij, IIT Kharagpur
+- **Hackathons:** Hexafalls 2025, Craftncode 2024
+- **Web3 programs:** Algorand Buildstation, Team1 Avalanche, Rise In (Celo and Stellar)
 
-### Leadership and volunteering
+## Leadership and volunteering
 
-| Role | Where |
-|---|---|
-| **Organizer** | Smart Make-A-Thon |
-| **Domain Lead and volunteer** | Smart Maker's Festival, 2024 and 2025 |
-| **Core member and website creator** | IEM Comicverse |
-| **Website creator** | Converge, Kolkata Film Festival, Smart Society Olympiad, Spell Bee |
-| **Volunteer** | Mechatronica, Innovacion, Smart Society Olympiad |
+- **Organizer**, Smart Make-A-Thon
+- **Domain Lead and volunteer**, Smart Maker's Festival, 2024 and 2025
+- **Core member and website creator**, IEM Comicverse
+- **Website creator** for Converge, Kolkata Film Festival, Smart Society Olympiad and Spell Bee
+- **Volunteer** at Mechatronica, Innovacion and Smart Society Olympiad
 
-## Skills
+## Tech stack
 
-| Area | Tools |
-|---|---|
-| **Languages** | TypeScript, JavaScript, Python, Rust, C#, C, C++ |
-| **Web** | React, Next.js, Node.js, Express, FastAPI, Tailwind CSS |
-| **AI** | Machine learning, NLP, AI agents, Gemini and Claude APIs |
-| **Web3** | Soroban (Stellar), Anchor (Solana), Compact (Midnight), MetaMask Smart Accounts |
-| **Games** | Unity, Three.js, Phaser |
-| **Data** | MongoDB, Supabase, Firebase, SQL |
+<p align="center"><b>Languages</b></p>
+<p align="center"><img alt="Languages: ts, js, py, rust, cs, cpp, c" src="https://skillicons.dev/icons?i=ts,js,py,rust,cs,cpp,c"></p>
 
-<details>
-<summary><b>School results</b></summary>
+<p align="center"><b>Web and frameworks</b></p>
+<p align="center"><img alt="Web and frameworks: react, nextjs, nodejs, express, fastapi, tailwind, vite" src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,tailwind,vite"></p>
 
-| Gokhale Memorial Girls' School, Kolkata | Score |
-|---|---|
-| Class XII (CBSE) | 89.6% |
-| Class X (CBSE) | 96% |
+<p align="center"><b>AI, data and tools</b></p>
+<p align="center"><img alt="AI, data and tools: sklearn, mongodb, supabase, firebase, docker, git, vercel" src="https://skillicons.dev/icons?i=sklearn,mongodb,supabase,firebase,docker,git,vercel"></p>
 
-</details>
+<p align="center"><b>Game development</b></p>
+<p align="center"><img alt="Game development: unity, threejs" src="https://skillicons.dev/icons?i=unity,threejs"></p>
+
+<p align="center"><b>Blockchain and Web3</b></p>
+<p align="center">
+  <img alt="Stellar" src="https://img.shields.io/badge/Stellar-3E4C59?style=flat-square&logo=stellar&logoColor=white">
+  <img alt="Ethereum" src="https://img.shields.io/badge/Ethereum-3C3C3D?style=flat-square&logo=ethereum&logoColor=white">
+  <img alt="Solana" src="https://img.shields.io/badge/Solana-9945FF?style=flat-square&logo=solana&logoColor=white">
+  <img alt="Algorand" src="https://img.shields.io/badge/Algorand-2D7D8A?style=flat-square&logo=algorand&logoColor=white">
+  <img alt="Midnight" src="https://img.shields.io/badge/Midnight-4B2E9E?style=flat-square">
+</p>
+
+## GitHub activity
+
+<p align="center"><img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=sylvia-barick&theme=transparent&hide_border=true&disable_animations=true"></p>
+
+## Contact
+
+[Portfolio](https://sylvia-seven.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sylvia-barick-081651321/) · [X](https://x.com/5_barick) · taniabarick15@gmail.com
