@@ -1,13 +1,15 @@
-<h1 align="center">Hi, I'm Sylvia Barick</h1>
+<h1 align="center">Hi, I'm Sylvia Barick 👋</h1>
 
 <p align="center">I build AI tools, blockchain apps and browser games, and put them online for people to use.</p>
 
 ## About me
 
-- **Studying** B.Tech in Computer Science (AI & ML) at the Institute of Engineering & Management, Kolkata, 2024 to present, with a **CGPA of 8.8**
-- **Building** AI agents for payments and team knowledge, and privacy-focused apps on Stellar and Midnight
-- **Making games** in Unity, Three.js and Phaser that anyone can play in the browser
-- **Contributing** to open source, with a pull request merged into [ethereum.org](https://github.com/ethereum/ethereum-org-website/pull/20221) and fixes submitted to Bitcoin Dev Kit, TanStack and Graphify
+- **AI and Web3 builder** who takes ideas from hackathon prototype to live product
+- Co-built **[PAWnic](https://pawnic.djyo.tech/)**, a multiplayer game live on Stellar Mainnet, with **1,700+ on-chain payments from 140+ wallets** during its testnet beta
+- Built **Reflow**, a payment recovery agent for Razorpay that checks every action against safety rules before it runs
+- **Open source contributor** with code merged into [ethereum.org](https://github.com/ethereum/ethereum-org-website/pull/20221), and fixes submitted to Bitcoin Dev Kit, TanStack and Graphify
+- Won the **Tech Triad Hackathon at IIT Kharagpur** and organized Smart Make-A-Thon
+- Studying **B.Tech CSE (AI & ML)** at IEM Kolkata, 2024 to present, **CGPA 8.8**
 
 ## Projects
 
@@ -25,6 +27,7 @@
 
 | Project | What it does | Built with | Links |
 |---|---|---|---|
+| **PAWnic** (team) | Real-time multiplayer game where players buy in, pass a ticking cat, and survivors are paid out on-chain. 1,700+ testnet payments from 140+ wallets, and live on Mainnet. | Next.js, TypeScript, Supabase, Stellar | [Live](https://pawnicmainnet.djyo.tech/) · [Code](https://github.com/sylvia-barick/pawnic) |
 | **Confidential Splits** | Splits group expenses while keeping each person's balance private with zero-knowledge proofs. | TypeScript, React, Midnight, Compact | [Live](https://midlev4.vercel.app) · [Code](https://github.com/sylvia-barick/confidential_splits) |
 | **SplitStellar** | Splits cross-border expenses and reduces the number of payments needed to settle up. | Next.js, Rust, Soroban, Stellar | [Live](https://splitstellar-one.vercel.app) · [Code](https://github.com/sylvia-barick/splitstellar) |
 | **Umbra** (team) | Options trading protocol made of five smart contracts, deployed on Stellar testnet. | Rust, Soroban, TypeScript | [Code](https://github.com/sylvia-barick/umbra) |
@@ -46,7 +49,7 @@ All of these run in the browser. Click a picture to play.
     <td width="50%" valign="top">
       <a href="https://pawnic.djyo.tech/"><img alt="PAWnic start screen" src="https://raw.githubusercontent.com/sylvia-barick/sylvia-barick/main/assets/pawnic.jpg"></a><br>
       <b>PAWnic</b> (team)<br>
-      Real-time multiplayer "hot potato" with a cat: pass it in time, and the last player left wins the on-chain prize pool.<br>
+      Real-time multiplayer "hot potato" with a cat: pass it in time and survive to win a share of the on-chain prize pool.<br>
       <i>Next.js, Supabase, Stellar</i><br>
       <a href="https://pawnic.djyo.tech/">Play</a> · <a href="https://github.com/sylvia-barick/pawnic">Code</a>
     </td>
