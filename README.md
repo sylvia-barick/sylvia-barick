@@ -9,7 +9,8 @@
 - Built **Reflow**, a payment recovery agent for Razorpay that checks every action against safety rules before it runs
 - **Open source contributor** with code merged into [ethereum.org](https://github.com/ethereum/ethereum-org-website/pull/20221), and fixes submitted to Bitcoin Dev Kit, TanStack and Graphify
 - Won the **Tech Triad Hackathon at IIT Kharagpur** and organized Smart Make-A-Thon
-- Studying **B.Tech CSE (AI & ML)** , 2024 to present, **CGPA 8.8**
+- Part of the **ETHKolkata growth team**, helping grow the local Ethereum community
+- Studying **B.Tech CSE (AI & ML)**, 2024 to present, **CGPA 8.8**
 
 ## Projects
 
@@ -103,9 +104,10 @@ All of these run in the browser. Click a picture to play.
 
 ## Leadership and volunteering
 
+- **Growth team**, ETHKolkata
 - **Organizer**, Smart Make-A-Thon
 - **Domain Lead and volunteer**, Smart Maker's Festival, 2024 and 2025
-- **Core member and website creator**, IEM Comicverse
+- **Core member and website creator**, Comicverse
 - **Website creator** for Converge, Kolkata Film Festival, Smart Society Olympiad and Spell Bee
 - **Volunteer** at Mechatronica, Innovacion and Smart Society Olympiad
 
@@ -138,4 +140,10 @@ All of these run in the browser. Click a picture to play.
 
 ## Contact
 
-[Portfolio](https://sylvia-seven.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sylvia-barick-081651321/) · [X](https://x.com/5_barick) · taniabarick15@gmail.com
+The best ways to reach me:
+
+- **Email:** taniabarick15@gmail.com
+- **LinkedIn:** [Sylvia Barick](https://www.linkedin.com/in/sylvia-barick-081651321/)
+- **X:** [@Sylviabarick](https://x.com/Sylviabarick)
+- **Portfolio:** [sylvia-seven.vercel.app](https://sylvia-seven.vercel.app/)
+- **GitHub:** [sylvia-barick](https://github.com/sylvia-barick)
