@@ -9,7 +9,7 @@
 - Built **Reflow**, a payment recovery agent for Razorpay that checks every action against safety rules before it runs
 - **Open source contributor** with code merged into [ethereum.org](https://github.com/ethereum/ethereum-org-website/pull/20221), and fixes submitted to Bitcoin Dev Kit, TanStack and Graphify
 - Won the **Tech Triad Hackathon at IIT Kharagpur** and organized Smart Make-A-Thon
-- Studying **B.Tech CSE (AI & ML)** at IEM Kolkata, 2024 to present, **CGPA 8.8**
+- Studying **B.Tech CSE (AI & ML)** , 2024 to present, **CGPA 8.8**
 
 ## Projects
 
