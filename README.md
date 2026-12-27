@@ -19,20 +19,20 @@
 | Project | What it does | Built with | Links |
 |---|---|---|---|
 | **Reflow** | Works out why a Razorpay payment failed and picks a recovery action. A separate verifier blocks any action that breaks a safety rule. | Python, FastAPI, scikit-learn, SQLite | [Code](https://github.com/sylvia-barick/reflow) |
-| **Provenance** | Pulls team decisions out of Discord chats and stores them in a searchable knowledge graph. | Next.js, TypeScript, Gemini, HydraDB | [Live](https://prova-9zmp.vercel.app/) · [Code](https://github.com/sylvia-barick/prova) |
+| **Provenance** | Pulls team decisions out of Discord chats and stores them in a searchable knowledge graph. | Next.js, TypeScript, Gemini, HydraDB | [Live](https://prova-9zmp.vercel.app/)&nbsp;·&nbsp;[Code](https://github.com/sylvia-barick/prova) |
 | **Sentinel** | Learns the rules of a payment flow from one correct example, then finds the exact step where a broken one fails. | Python, Claude API | [Code](https://github.com/sylvia-barick/Sentinel) |
-| **AEGIS** | AI agents that detect and verify disasters, then release relief funds on a blockchain testnet. | TypeScript, AI agents, Ethereum Sepolia | [Live](https://aegis-amber.vercel.app) · [Code](https://github.com/sylvia-barick/aegis) |
-| **Mindpal** | Platform for early autism detection and support, combining EEG analysis, VR and IoT. | TypeScript, React, VR | [Live](https://mindpal222.vercel.app) · [Code](https://github.com/sylvia-barick/mindpal222) |
+| **AEGIS** | AI agents that detect and verify disasters, then release relief funds on a blockchain testnet. | TypeScript, AI agents, Ethereum Sepolia | [Live](https://aegis-amber.vercel.app)&nbsp;·&nbsp;[Code](https://github.com/sylvia-barick/aegis) |
+| **Mindpal** | Platform for early autism detection and support, combining EEG analysis, VR and IoT. | TypeScript, React, VR | [Live](https://mindpal222.vercel.app)&nbsp;·&nbsp;[Code](https://github.com/sylvia-barick/mindpal222) |
 
 ### Web3
 
 | Project | What it does | Built with | Links |
 |---|---|---|---|
-| **PAWnic** | Real-time multiplayer game where players buy in, pass a ticking cat, and survivors are paid out on-chain. 1,700+ testnet payments from 140+ wallets, and live on Mainnet. | Next.js, TypeScript, Supabase, Stellar | [Live](https://pawnicmainnet.djyo.tech/) · [Code](https://github.com/sylvia-barick/pawnic) |
-| **Confidential Splits** | Splits group expenses while keeping each person's balance private with zero-knowledge proofs. | TypeScript, React, Midnight, Compact | [Live](https://midlev4.vercel.app) · [Code](https://github.com/sylvia-barick/confidential_splits) |
-| **SplitStellar** | Splits cross-border expenses and reduces the number of payments needed to settle up. | Next.js, Rust, Soroban, Stellar | [Live](https://splitstellar-one.vercel.app) · [Code](https://github.com/sylvia-barick/splitstellar) |
+| **PAWnic** | Real-time multiplayer game where players buy in, pass a ticking cat, and survivors are paid out on-chain. 1,700+ testnet payments from 140+ wallets, and live on Mainnet. | Next.js, TypeScript, Supabase, Stellar | [Live](https://pawnicmainnet.djyo.tech/)&nbsp;·&nbsp;[Code](https://github.com/sylvia-barick/pawnic) |
+| **Confidential Splits** | Splits group expenses while keeping each person's balance private with zero-knowledge proofs. | TypeScript, React, Midnight, Compact | [Live](https://midlev4.vercel.app)&nbsp;·&nbsp;[Code](https://github.com/sylvia-barick/confidential_splits) |
+| **SplitStellar** | Splits cross-border expenses and reduces the number of payments needed to settle up. | Next.js, Rust, Soroban, Stellar | [Live](https://splitstellar-one.vercel.app)&nbsp;·&nbsp;[Code](https://github.com/sylvia-barick/splitstellar) |
 | **Umbra** | Options trading protocol made of five smart contracts, deployed on Stellar testnet. | Rust, Soroban, TypeScript | [Code](https://github.com/sylvia-barick/umbra) |
-| **AutoPay Agent** | Manages and pays subscriptions through a Telegram bot, with budget limits and gasless payments. | React, Node.js, MongoDB, MetaMask | [Live](https://autopay-frontend-rouge.vercel.app/) · [Code](https://github.com/sylvia-barick/autopay_agent) |
+| **AutoPay Agent** | Manages and pays subscriptions through a Telegram bot, with budget limits and gasless payments. | React, Node.js, MongoDB, MetaMask | [Live](https://autopay-frontend-rouge.vercel.app/)&nbsp;·&nbsp;[Code](https://github.com/sylvia-barick/autopay_agent) |
 
 ## Games
 
