@@ -101,6 +101,7 @@ All of these run in the browser. Click a picture to play.
 | **TanStack Pacer** | The async queue stops for good when taking items from the back | [#324](https://github.com/TanStack/pacer/issues/324) | ![Status](https://img.shields.io/github/issues/detail/state/TanStack/pacer/324?label=) |
 | **ethereum.org** | Layer 2 data is frozen because the API it came from was shut down | [#20268](https://github.com/ethereum/ethereum-org-website/issues/20268) | ![Status](https://img.shields.io/github/issues/detail/state/ethereum/ethereum-org-website/20268?label=) |
 | **Graphify** | Merging two git branches silently deletes graph data | [#6322](https://github.com/Graphify-Labs/graphify/issues/6322) | ![Status](https://img.shields.io/github/issues/detail/state/Graphify-Labs/graphify/6322?label=) |
+| **Bitcoin Dev Kit** (bdk-sp) | Derive\_sp silently drops P2SH-P2WPKH inputs, creating outputs the receiver can't find | [#83](https://github.com/bitcoindevkit/bdk-sp/issues/83) | ![Status](https://img.shields.io/github/issues/detail/state/bitcoindevkit/bdk-sp/83?label=) |
 
 <!-- bug-reports:end -->
 
