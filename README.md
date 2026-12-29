@@ -7,7 +7,7 @@
 - **AI and Web3 builder** who takes ideas from hackathon prototype to live product
 - Built **[PAWnic](https://pawnic.djyo.tech/)**, a multiplayer game live on Stellar Mainnet, with **1,700+ on-chain payments from 140+ wallets** during its testnet beta
 - Built **Reflow**, a payment recovery agent for Razorpay that checks every action against safety rules before it runs
-- **Open source contributor** with code merged into [ethereum.org](https://github.com/ethereum/ethereum-org-website/pull/20221), and fixes submitted to Bitcoin Dev Kit, TanStack and Graphify
+- **Open source contributor** with code merged into [ethereum.org](https://github.com/ethereum/ethereum-org-website/pull/20221), and fixes submitted to Bitcoin Dev Kit, TanStack, Graphify, Selfgraph and AOSSIE's Perspective
 - Won the **Tech Triad Hackathon at IIT Kharagpur** and organized Smart Make-A-Thon
 - Part of the **ETHKolkata growth team**, helping grow the local Ethereum community
 - Studying **B.Tech CSE (AI & ML)**, 2024 to present, **CGPA 8.8**
@@ -85,10 +85,10 @@ All of these run in the browser. Click a picture to play.
 | **Bitcoin Dev Kit** (bdk-sp) | Stops eligible inputs being skipped, which left silent payments the receiver could never find | [#85](https://github.com/bitcoindevkit/bdk-sp/pull/85) | ![Status](https://img.shields.io/github/pulls/detail/state/bitcoindevkit/bdk-sp/85?label=) |
 | **TanStack Pacer** | Fixes an async queue that stopped for good when taking items from the back | [#326](https://github.com/TanStack/pacer/pull/326) | ![Status](https://img.shields.io/github/pulls/detail/state/TanStack/pacer/326?label=) |
 | **Graphify** | Stops git merges from silently deleting graph data | [#6325](https://github.com/Graphify-Labs/graphify/pull/6325) | ![Status](https://img.shields.io/github/pulls/detail/state/Graphify-Labs/graphify/6325?label=) |
-| **Selfgraph** | Fully erases a source's values, including those left behind by deletes, edits and unmerges | [#2143](https://github.com/hydra-db/selfgraph/pull/2143) | ![Status](https://img.shields.io/github/pulls/detail/state/hydra-db/selfgraph/2143?label=) |
-| **Selfgraph** | Erase values a source later changed (2/3) | [#2158](https://github.com/hydra-db/selfgraph/pull/2158) | ![Status](https://img.shields.io/github/pulls/detail/state/hydra-db/selfgraph/2158?label=) |
-| **Selfgraph** | Erase values that merges and unmerges left (3/3) | [#2159](https://github.com/hydra-db/selfgraph/pull/2159) | ![Status](https://img.shields.io/github/pulls/detail/state/hydra-db/selfgraph/2159?label=) |
-| **Perspective** | Show an error instead of made-up results when analysis fails | [#212](https://github.com/AOSSIE-Org/Perspective/pull/212) | ![Status](https://img.shields.io/github/pulls/detail/state/AOSSIE-Org/Perspective/212?label=) |
+| **Selfgraph** | Erasing a source now also removes its values from deleted relations and earlier edits (part 1 of 3) | [#2143](https://github.com/hydra-db/selfgraph/pull/2143) | ![Status](https://img.shields.io/github/pulls/detail/state/hydra-db/selfgraph/2143?label=) |
+| **Selfgraph** | Also removes values that changed when entries were matched or de-duplicated (part 2 of 3) | [#2158](https://github.com/hydra-db/selfgraph/pull/2158) | ![Status](https://img.shields.io/github/pulls/detail/state/hydra-db/selfgraph/2158?label=) |
+| **Selfgraph** | Also removes values left behind by merges and undone merges (part 3 of 3) | [#2159](https://github.com/hydra-db/selfgraph/pull/2159) | ![Status](https://img.shields.io/github/pulls/detail/state/hydra-db/selfgraph/2159?label=) |
+| **Perspective** (AOSSIE) | Shows a clear error instead of made-up results when an article can't be analysed | [#212](https://github.com/AOSSIE-Org/Perspective/pull/212) | ![Status](https://img.shields.io/github/pulls/detail/state/AOSSIE-Org/Perspective/212?label=) |
 
 <!-- pull-requests:end -->
 
@@ -104,8 +104,8 @@ All of these run in the browser. Click a picture to play.
 | **TanStack Pacer** | The async queue stops for good when taking items from the back | [#324](https://github.com/TanStack/pacer/issues/324) | ![Status](https://img.shields.io/github/issues/detail/state/TanStack/pacer/324?label=) |
 | **ethereum.org** | Layer 2 data is frozen because the API it came from was shut down | [#20268](https://github.com/ethereum/ethereum-org-website/issues/20268) | ![Status](https://img.shields.io/github/issues/detail/state/ethereum/ethereum-org-website/20268?label=) |
 | **Graphify** | Merging two git branches silently deletes graph data | [#6322](https://github.com/Graphify-Labs/graphify/issues/6322) | ![Status](https://img.shields.io/github/issues/detail/state/Graphify-Labs/graphify/6322?label=) |
-| **Bitcoin Dev Kit** (bdk-sp) | Derive\_sp silently drops P2SH-P2WPKH inputs, creating outputs the receiver can't find | [#83](https://github.com/bitcoindevkit/bdk-sp/issues/83) | ![Status](https://img.shields.io/github/issues/detail/state/bitcoindevkit/bdk-sp/83?label=) |
-| **Perspective** | Results page shows made-up scores and "All claims verified" when analysis fails | [#211](https://github.com/AOSSIE-Org/Perspective/issues/211) | ![Status](https://img.shields.io/github/issues/detail/state/AOSSIE-Org/Perspective/211?label=) |
+| **Bitcoin Dev Kit** (bdk-sp) | Some eligible inputs are silently skipped, creating payments the receiver can't find | [#83](https://github.com/bitcoindevkit/bdk-sp/issues/83) | ![Status](https://img.shields.io/github/issues/detail/state/bitcoindevkit/bdk-sp/83?label=) |
+| **Perspective** (AOSSIE) | The results page shows made-up scores and "All claims verified" when the analysis fails | [#211](https://github.com/AOSSIE-Org/Perspective/issues/211) | ![Status](https://img.shields.io/github/issues/detail/state/AOSSIE-Org/Perspective/211?label=) |
 
 <!-- bug-reports:end -->
 
