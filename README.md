@@ -88,6 +88,7 @@ All of these run in the browser. Click a picture to play.
 | **Selfgraph** | Fully erases a source's values, including those left behind by deletes, edits and unmerges | [#2143](https://github.com/hydra-db/selfgraph/pull/2143) | ![Status](https://img.shields.io/github/pulls/detail/state/hydra-db/selfgraph/2143?label=) |
 | **Selfgraph** | Erase values a source later changed (2/3) | [#2158](https://github.com/hydra-db/selfgraph/pull/2158) | ![Status](https://img.shields.io/github/pulls/detail/state/hydra-db/selfgraph/2158?label=) |
 | **Selfgraph** | Erase values that merges and unmerges left (3/3) | [#2159](https://github.com/hydra-db/selfgraph/pull/2159) | ![Status](https://img.shields.io/github/pulls/detail/state/hydra-db/selfgraph/2159?label=) |
+| **Perspective** | Show an error instead of made-up results when analysis fails | [#212](https://github.com/AOSSIE-Org/Perspective/pull/212) | ![Status](https://img.shields.io/github/pulls/detail/state/AOSSIE-Org/Perspective/212?label=) |
 
 <!-- pull-requests:end -->
 
@@ -104,6 +105,7 @@ All of these run in the browser. Click a picture to play.
 | **ethereum.org** | Layer 2 data is frozen because the API it came from was shut down | [#20268](https://github.com/ethereum/ethereum-org-website/issues/20268) | ![Status](https://img.shields.io/github/issues/detail/state/ethereum/ethereum-org-website/20268?label=) |
 | **Graphify** | Merging two git branches silently deletes graph data | [#6322](https://github.com/Graphify-Labs/graphify/issues/6322) | ![Status](https://img.shields.io/github/issues/detail/state/Graphify-Labs/graphify/6322?label=) |
 | **Bitcoin Dev Kit** (bdk-sp) | Derive\_sp silently drops P2SH-P2WPKH inputs, creating outputs the receiver can't find | [#83](https://github.com/bitcoindevkit/bdk-sp/issues/83) | ![Status](https://img.shields.io/github/issues/detail/state/bitcoindevkit/bdk-sp/83?label=) |
+| **Perspective** | Results page shows made-up scores and "All claims verified" when analysis fails | [#211](https://github.com/AOSSIE-Org/Perspective/issues/211) | ![Status](https://img.shields.io/github/issues/detail/state/AOSSIE-Org/Perspective/211?label=) |
 
 <!-- bug-reports:end -->
 
