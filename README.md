@@ -7,7 +7,7 @@
 - **AI and Web3 builder** who takes ideas from hackathon prototype to live product
 - Built **[PAWnic](https://pawnic.djyo.tech/)**, a multiplayer game live on Stellar Mainnet, with **1,700+ on-chain payments from 140+ wallets** during its testnet beta
 - Built **Reflow**, a payment recovery agent for Razorpay that checks every action against safety rules before it runs
-- **Open source contributor** with code merged into [ethereum.org](https://github.com/ethereum/ethereum-org-website/pull/20221), and fixes submitted to Bitcoin Dev Kit, TanStack, Graphify, Selfgraph and AOSSIE's Perspective
+- **Open source contributor** with code merged into [ethereum.org](https://github.com/ethereum/ethereum-org-website/pull/20221) and [Selfgraph](https://github.com/hydra-db/selfgraph/pull/2143), and fixes submitted to Bitcoin Dev Kit, TanStack, Graphify and AOSSIE's Perspective
 - Won the **Tech Triad Hackathon at IIT Kharagpur** and organized Smart Make-A-Thon
 - Part of the **ETHKolkata growth team**, helping grow the local Ethereum community
 - Studying **B.Tech CSE (AI & ML)**, 2024 to present, **CGPA 8.8**
@@ -80,15 +80,16 @@ All of these run in the browser. Click a picture to play.
 | Project | What the change does | Pull request | Status |
 |---|---|---|---|
 | **ethereum.org** | Keeps the "Copied" label visible for its full time after a repeat copy, with an end-to-end test | [#20221](https://github.com/ethereum/ethereum-org-website/pull/20221) | ![Status](https://img.shields.io/github/pulls/detail/state/ethereum/ethereum-org-website/20221?label=) |
+| **Selfgraph** | Erasing a source now also removes its values from deleted relations and earlier edits (part 1 of 3) | [#2143](https://github.com/hydra-db/selfgraph/pull/2143) | ![Status](https://img.shields.io/github/pulls/detail/state/hydra-db/selfgraph/2143?label=) |
+| **Selfgraph** | Also removes values that changed when entries were matched or de-duplicated (part 2 of 3) | [#2158](https://github.com/hydra-db/selfgraph/pull/2158) | ![Status](https://img.shields.io/github/pulls/detail/state/hydra-db/selfgraph/2158?label=) |
 | **ethereum.org** | Moves the layer 2 data fetchers to a new API after the old one shut down | [#20269](https://github.com/ethereum/ethereum-org-website/pull/20269) | ![Status](https://img.shields.io/github/pulls/detail/state/ethereum/ethereum-org-website/20269?label=) |
 | **ethereum.org** | Adds support for videos hosted on X, plus the Devcon 8 Mumbai video | [#19828](https://github.com/ethereum/ethereum-org-website/pull/19828) | ![Status](https://img.shields.io/github/pulls/detail/state/ethereum/ethereum-org-website/19828?label=) |
 | **Bitcoin Dev Kit** (bdk-sp) | Stops eligible inputs being skipped, which left silent payments the receiver could never find | [#85](https://github.com/bitcoindevkit/bdk-sp/pull/85) | ![Status](https://img.shields.io/github/pulls/detail/state/bitcoindevkit/bdk-sp/85?label=) |
 | **TanStack Pacer** | Fixes an async queue that stopped for good when taking items from the back | [#326](https://github.com/TanStack/pacer/pull/326) | ![Status](https://img.shields.io/github/pulls/detail/state/TanStack/pacer/326?label=) |
 | **Graphify** | Stops git merges from silently deleting graph data | [#6325](https://github.com/Graphify-Labs/graphify/pull/6325) | ![Status](https://img.shields.io/github/pulls/detail/state/Graphify-Labs/graphify/6325?label=) |
-| **Selfgraph** | Erasing a source now also removes its values from deleted relations and earlier edits (part 1 of 3) | [#2143](https://github.com/hydra-db/selfgraph/pull/2143) | ![Status](https://img.shields.io/github/pulls/detail/state/hydra-db/selfgraph/2143?label=) |
-| **Selfgraph** | Also removes values that changed when entries were matched or de-duplicated (part 2 of 3) | [#2158](https://github.com/hydra-db/selfgraph/pull/2158) | ![Status](https://img.shields.io/github/pulls/detail/state/hydra-db/selfgraph/2158?label=) |
-| **Selfgraph** | Also removes values left behind by merges and undone merges (part 3 of 3) | [#2159](https://github.com/hydra-db/selfgraph/pull/2159) | ![Status](https://img.shields.io/github/pulls/detail/state/hydra-db/selfgraph/2159?label=) |
+| **Selfgraph** | Erasing a source also removes values left behind by merges and undone merges (part 3 of 3) | [#2159](https://github.com/hydra-db/selfgraph/pull/2159) | ![Status](https://img.shields.io/github/pulls/detail/state/hydra-db/selfgraph/2159?label=) |
 | **Perspective** (AOSSIE) | Shows a clear error instead of made-up results when an article can't be analysed | [#212](https://github.com/AOSSIE-Org/Perspective/pull/212) | ![Status](https://img.shields.io/github/pulls/detail/state/AOSSIE-Org/Perspective/212?label=) |
+| **Kolkata, an open city** (browser game) | Makes the city and its people look and move more realistically, with better lighting, weather and character animation | [#22](https://github.com/debojyoti10CC/kolkata-open-city/pull/22) | ![Status](https://img.shields.io/github/pulls/detail/state/debojyoti10CC/kolkata-open-city/22?label=) |
 
 <!-- pull-requests:end -->
 
@@ -106,6 +107,7 @@ All of these run in the browser. Click a picture to play.
 | **Graphify** | Merging two git branches silently deletes graph data | [#6322](https://github.com/Graphify-Labs/graphify/issues/6322) | ![Status](https://img.shields.io/github/issues/detail/state/Graphify-Labs/graphify/6322?label=) |
 | **Bitcoin Dev Kit** (bdk-sp) | Some eligible inputs are silently skipped, creating payments the receiver can't find | [#83](https://github.com/bitcoindevkit/bdk-sp/issues/83) | ![Status](https://img.shields.io/github/issues/detail/state/bitcoindevkit/bdk-sp/83?label=) |
 | **Perspective** (AOSSIE) | The results page shows made-up scores and "All claims verified" when the analysis fails | [#211](https://github.com/AOSSIE-Org/Perspective/issues/211) | ![Status](https://img.shields.io/github/issues/detail/state/AOSSIE-Org/Perspective/211?label=) |
+| **Selfgraph** | Some values of an erased source still remain after a merge is undone | [#2293](https://github.com/hydra-db/selfgraph/issues/2293) | ![Status](https://img.shields.io/github/issues/detail/state/hydra-db/selfgraph/2293?label=) |
 
 <!-- bug-reports:end -->
 
